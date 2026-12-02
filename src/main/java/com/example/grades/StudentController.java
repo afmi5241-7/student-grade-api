@@ -43,4 +43,9 @@ public class StudentController {
         logger.info("Added student: id={}, name={}", s.getId(), s.getName());
         return s;
     }
+    @GetMapping("/health")
+    public java.util.Map<String, String> health() {
+        logger.info("Health check requested");
+        return java.util.Map.of("status", "UP");
+    }
 }
