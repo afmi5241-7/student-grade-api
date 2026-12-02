@@ -45,7 +45,7 @@ public class StudentController {
     }
     @GetMapping("/health")
     public java.util.Map<String, String> health() {
-        logger.info("Health check requested");
-        return java.util.Map.of("status", "UP");
+        logger.info("Health check called");
+        return java.util.Map.of("status", "Abdullah");
     }
 }
